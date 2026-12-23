@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="AttendancePortalApp" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="edu.portal.attendance.AttendancePortalApp" />
+    <module name="student-attendance-portal" />
+    <option name="PROGRAM_PARAMETERS" value="--config config/attendance.properties --query CS --page 1 --page-size 25" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

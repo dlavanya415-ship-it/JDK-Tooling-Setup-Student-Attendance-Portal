@@ -1,0 +1,46 @@
+name: Java 21 Maven CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Build, Test, and Smoke-Run (JDK 21)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Temurin JDK 21 with Maven cache
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+
+      - name: Verify toolchain versions
+        run: |
+          java -version
+          mvn --version
+
+      - name: Compile, enforce rules, run JUnit 5 tests, and package JAR
+        run: mvn --batch-mode --no-transfer-progress clean verify
+
+      - name: Smoke-run packaged artifact
+        run: |
+          java -jar target/student-attendance-portal-1.0.0.jar \
+            --config config/attendance.properties \
+            --query CS \
+            --page 1 \
+            --page-size 25

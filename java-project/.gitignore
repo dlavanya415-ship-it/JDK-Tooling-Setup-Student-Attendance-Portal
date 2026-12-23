@@ -1,0 +1,47 @@
+# Maven build output
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA local workspace state
+# Shared run configurations under .idea/runConfigurations/ can be tracked selectively if desired.
+.idea/*
+!.idea/runConfigurations/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+.idea/shelf/
+.idea/httpRequests/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Java runtime artifacts & crash logs
+hs_err_pid*.log
+replay_pid*.log
+*.class
+*.log
+*.tmp
+
+# Local environment overrides & potential secrets
+.env
+.env.*
+!.env.example
+config/local.properties
+*.jks
+*.p12
+*.keystore
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

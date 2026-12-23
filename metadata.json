@@ -1,0 +1,6 @@
+{
+  "name": "Student Attendance Portal — Java 21 Tooling",
+  "description": "Production-ready Java 21 and Maven Student Attendance Portal project with 45,000-record processing, strict validation, JUnit 5 tests, GitHub Actions CI, and an interactive workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
